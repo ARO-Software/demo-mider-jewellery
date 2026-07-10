@@ -3,765 +3,269 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>MIDER Jewellery — Gold &amp; Diamonds · Gold Souk, Deira Dubai</title>
-<meta name="description" content="MIDER Jewellery (مدر للذهب والمجوهرات) — a Dubai gold house in Deira's Gold Souk. 21 &amp; 22K gold sets, diamonds, bridal collections and bespoke commissions. Book a viewing on WhatsApp." />
-<meta name="theme-color" content="#F6F2EB" />
-<meta property="og:title" content="MIDER Jewellery — Gold & Diamonds, Deira Dubai" />
-<meta property="og:description" content="A Dubai gold house in the heart of the Gold Souk. Gold sets, diamonds, bridal and bespoke." />
-<meta property="og:type" content="website" />
-
+<title>MIDER Jewellery — Gold House · Deira, Dubai</title>
+<meta name="description" content="MIDER Jewellery — a Deira gold house crafting 21K & 22K gold, bridal sets, diamonds and bespoke pieces. The Gold Center, Al Ras, Deira, Dubai. Visit or message us on WhatsApp." />
+<meta name="theme-color" content="#1C1411" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Reem+Kufi:wght@400;500;600&display=swap" rel="stylesheet" />
-
-<style>
-:root{
-  --alabaster:#F6F2EB;      /* warm marble white bg */
-  --porcelain:#FBF9F4;      /* lighter panels */
-  --walnut:#3A281A;         /* warm walnut text */
-  --espresso:#241812;       /* deepest brown/near-black */
-  --ink:#1C130D;
-  --stone:#8A7A68;          /* muted caption brown */
-  --vein:#E3DBCE;           /* marble hairline */
-  --gold-deep:#9A6E1C;
-  --gold:#C39A45;
-  --gold-lite:#E9CE86;
-  --gold-hi:#F8ECC2;
-  --grad-gold:linear-gradient(135deg,#9A6E1C 0%,#C39A45 26%,#F2DC9C 50%,#C39A45 74%,#8C6318 100%);
-  --grad-gold-soft:linear-gradient(120deg,#B98F3C,#E7CD87 55%,#B98F3C);
-  --shadow-soft:0 18px 50px -24px rgba(58,40,26,.45);
-  --shadow-lift:0 26px 70px -30px rgba(58,40,26,.55);
-  --sp:clamp(4.5rem,11vw,8.5rem);
-  --edge:clamp(1.25rem,5vw,2.75rem);
-  --maxw:1200px;
-}
-
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-
-body{
-  font-family:'Jost',-apple-system,BlinkMacSystemFont,sans-serif;
-  color:var(--walnut);
-  background:var(--alabaster);
-  line-height:1.65;
-  font-weight:300;
-  overflow-x:hidden;
-  -webkit-font-smoothing:antialiased;
-  text-rendering:optimizeLegibility;
-}
-
-/* marble atmosphere: subtle warm veining rendered in CSS (no image weight) */
-body::before{
-  content:"";
-  position:fixed;inset:0;z-index:-2;
-  background:
-    radial-gradient(120% 80% at 78% -10%, #FFFDF8 0%, rgba(255,253,248,0) 55%),
-    radial-gradient(90% 70% at 6% 110%, #F0E9DB 0%, rgba(240,233,219,0) 60%),
-    var(--alabaster);
-}
-body::after{
-  content:"";
-  position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.5;
-  background-image:
-    radial-gradient(1px 1px at 20% 30%, rgba(154,110,28,.10), transparent),
-    radial-gradient(1px 1px at 70% 60%, rgba(154,110,28,.08), transparent),
-    radial-gradient(1px 1px at 40% 80%, rgba(154,110,28,.06), transparent);
-}
-
-::selection{background:var(--gold-lite);color:var(--espresso)}
-
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-
-/* ---------- shared type ---------- */
-.serif{font-family:'Cormorant Garamond',Georgia,serif}
-.arabic{font-family:'Reem Kufi',sans-serif;direction:rtl}
-
-.eyebrow{
-  font-family:'Jost',sans-serif;
-  font-size:.72rem;font-weight:500;
-  letter-spacing:.34em;text-transform:uppercase;
-  color:var(--gold-deep);
-  display:inline-flex;align-items:center;gap:.7em;
-}
-.eyebrow::before{content:"";width:1.9rem;height:1px;background:var(--grad-gold)}
-
-.gold-text{
-  background:var(--grad-gold);
-  -webkit-background-clip:text;background-clip:text;
-  -webkit-text-fill-color:transparent;color:transparent;
-}
-
-h2.section-title{
-  font-family:'Cormorant Garamond',serif;
-  font-weight:500;
-  font-size:clamp(2.3rem,7.5vw,3.6rem);
-  line-height:1.04;
-  letter-spacing:.005em;
-  color:var(--espresso);
-}
-.lead{
-  font-size:clamp(1rem,2.6vw,1.12rem);
-  color:var(--stone);
-  max-width:42ch;
-  font-weight:300;
-}
-
-.wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:var(--edge)}
-section{padding-block:var(--sp)}
-
-/* ---------- buttons ---------- */
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:.6em;
-  min-height:52px;padding:.85rem 1.7rem;
-  font-family:'Jost',sans-serif;font-size:.82rem;font-weight:500;
-  letter-spacing:.14em;text-transform:uppercase;
-  border-radius:999px;cursor:pointer;border:1px solid transparent;
-  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,background-position .5s,color .3s;
-  background-size:200% 100%;
-}
-.btn svg{width:1.05em;height:1.05em;flex:none}
-.btn-gold{
-  color:var(--espresso);
-  background-image:var(--grad-gold);background-position:0 0;
-  box-shadow:0 10px 26px -12px rgba(154,110,28,.7);
-}
-.btn-gold:hover{transform:translateY(-3px);background-position:100% 0;box-shadow:0 16px 34px -12px rgba(154,110,28,.85)}
-.btn-ghost{
-  color:var(--walnut);
-  border-color:var(--gold);
-  background:linear-gradient(var(--porcelain),var(--porcelain));
-}
-.btn-ghost:hover{transform:translateY(-3px);color:var(--gold-deep);border-color:var(--gold-deep);box-shadow:var(--shadow-soft)}
-.btn:focus-visible{outline:2px solid var(--gold-deep);outline-offset:3px}
-
-/* ---------- emblem (signature) ---------- */
-.emblem{display:block}
-.emblem .stroke{stroke:url(#goldgrad);fill:none}
-.emblem .fillg{fill:url(#goldgrad)}
-
-/* ---------- header ---------- */
-header{
-  position:fixed;top:0;left:0;right:0;z-index:100;
-  transition:background .4s,box-shadow .4s,backdrop-filter .4s;
-}
-header .bar{
-  display:flex;align-items:center;justify-content:space-between;gap:1rem;
-  max-width:var(--maxw);margin-inline:auto;
-  padding:1.15rem var(--edge);
-  transition:padding .4s;
-}
-header.scrolled{
-  background:rgba(246,242,235,.82);
-  backdrop-filter:blur(14px) saturate(1.2);
-  -webkit-backdrop-filter:blur(14px) saturate(1.2);
-  box-shadow:0 1px 0 var(--vein),0 10px 30px -24px rgba(58,40,26,.5);
-}
-header.scrolled .bar{padding-block:.65rem}
-
-.brand{display:flex;align-items:center;gap:.7rem}
-.brand .emblem{width:38px;height:38px;transition:width .4s,height .4s}
-header.scrolled .brand .emblem{width:32px;height:32px}
-.brand-name{display:flex;flex-direction:column;line-height:1}
-.brand-name .en{
-  font-family:'Jost',sans-serif;font-weight:500;
-  letter-spacing:.32em;font-size:.82rem;
-  text-transform:uppercase;color:var(--espresso);
-  padding-left:.32em;
-}
-.brand-name .ar{
-  font-family:'Reem Kufi',sans-serif;direction:rtl;
-  font-size:.72rem;color:var(--gold-deep);margin-top:.18rem;letter-spacing:.02em;
-}
-
-nav.desktop{display:none}
-.header-cta{display:none}
-
-.menu-btn{
-  display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
-  width:48px;height:48px;padding:12px;background:none;border:none;cursor:pointer;
-}
-.menu-btn span{display:block;height:1.5px;width:100%;background:var(--espresso);transition:transform .35s,opacity .3s}
-.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
-.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
-.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
-
-/* mobile drawer */
-.drawer{
-  position:fixed;inset:0;z-index:99;
-  background:linear-gradient(180deg,#FBF9F4,#F0E7D7);
-  display:flex;flex-direction:column;justify-content:center;gap:.35rem;
-  padding:2rem var(--edge);
-  transform:translateY(-102%);
-  transition:transform .55s cubic-bezier(.76,0,.24,1);
-  visibility:hidden;
-}
-.drawer.open{transform:translateY(0);visibility:visible}
-.drawer a{
-  font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--espresso);
-  padding:.5rem 0;border-bottom:1px solid var(--vein);
-  display:flex;align-items:baseline;gap:1rem;
-}
-.drawer a .idx{font-family:'Jost',sans-serif;font-size:.7rem;letter-spacing:.2em;color:var(--gold-deep);font-weight:500}
-.drawer .btn{margin-top:1.6rem;align-self:flex-start}
-
-/* ---------- hero ---------- */
-.hero{
-  position:relative;
-  padding-top:clamp(8rem,26vw,10rem);
-  padding-bottom:var(--sp);
-  overflow:hidden;
-}
-.hero-inner{display:flex;flex-direction:column;gap:clamp(2.2rem,7vw,3rem)}
-.hero-emblem{width:clamp(58px,17vw,80px);height:auto}
-.hero h1{
-  font-family:'Cormorant Garamond',serif;
-  font-weight:500;
-  font-size:clamp(3rem,13vw,5.6rem);
-  line-height:.98;letter-spacing:.004em;
-  color:var(--espresso);
-}
-.hero h1 em{font-style:italic;color:var(--gold-deep);font-weight:500}
-.hero .kicker{
-  font-family:'Reem Kufi',sans-serif;direction:rtl;
-  font-size:clamp(1.15rem,4vw,1.5rem);color:var(--gold-deep);
-  margin-top:.9rem;letter-spacing:.01em;
-}
-.hero p.sub{margin-top:1.4rem;max-width:44ch;color:var(--stone);font-size:clamp(1rem,2.7vw,1.12rem)}
-.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
-.hero-cta .btn{flex:1 1 auto;min-width:0}
-
-.trust{
-  display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;
-  margin-top:2.2rem;padding-top:1.6rem;border-top:1px solid var(--vein);
-  font-size:.82rem;color:var(--stone);letter-spacing:.02em;
-}
-.stars{color:var(--gold);letter-spacing:.12em;font-size:.95rem}
-.trust .dot{width:3px;height:3px;border-radius:50%;background:var(--gold);display:inline-block}
-
-.hero-figure{position:relative}
-.hero-figure .frame{
-  position:relative;border-radius:8px;overflow:hidden;
-  box-shadow:var(--shadow-lift);
-  aspect-ratio:4/5;
-}
-.hero-figure .frame::after{
-  content:"";position:absolute;inset:0;border:1px solid rgba(248,236,194,.5);
-  box-shadow:inset 0 0 0 6px rgba(255,255,255,.06);border-radius:8px;pointer-events:none;
-}
-.hero-figure img{width:100%;height:100%;object-fit:cover}
-.hero-badge{
-  position:absolute;right:-.4rem;bottom:1.2rem;
-  background:var(--porcelain);border:1px solid var(--vein);
-  border-radius:999px;padding:.55rem 1.05rem;
-  display:flex;align-items:center;gap:.5rem;
-  box-shadow:var(--shadow-soft);
-  font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--walnut);
-}
-.hero-badge b{font-weight:600;color:var(--gold-deep)}
-
-/* karat rule */
-.karat-rule{display:flex;align-items:center;gap:1rem;margin-block:0}
-.karat-rule .line{height:1px;flex:1;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
-.karat-rule .dia{width:9px;height:9px;background:var(--grad-gold);transform:rotate(45deg);flex:none}
-
-/* ---------- about ---------- */
-.about{background:linear-gradient(180deg,transparent,rgba(240,233,219,.5) 40%,transparent)}
-.about-grid{display:flex;flex-direction:column;gap:clamp(2rem,7vw,3.2rem)}
-.about-figure{position:relative;border-radius:8px;overflow:hidden;box-shadow:var(--shadow-soft);aspect-ratio:4/5}
-.about-figure img{width:100%;height:100%;object-fit:cover;transform:scale(1.02)}
-.about-copy h2{margin-bottom:1.3rem}
-.about-copy p{margin-bottom:1.1rem;max-width:46ch}
-.about-copy p .serif{font-size:1.1em}
-.stats{display:flex;gap:clamp(1.2rem,5vw,2.4rem);margin-top:2rem;flex-wrap:wrap}
-.stat .num{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,7vw,2.8rem);color:var(--gold-deep);line-height:1}
-.stat .lab{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--stone);margin-top:.35rem}
-
-/* ---------- collections ---------- */
-.col-head{display:flex;flex-direction:column;gap:1rem;margin-bottom:2.8rem}
-.col-grid{display:grid;grid-template-columns:1fr;gap:1rem}
-.col-card{
-  position:relative;border:1px solid var(--vein);border-radius:10px;
-  background:var(--porcelain);
-  padding:2rem 1.7rem;overflow:hidden;
-  transition:transform .5s cubic-bezier(.2,.8,.2,1),box-shadow .5s,border-color .5s;
-}
-.col-card::before{
-  content:"";position:absolute;left:0;top:0;height:100%;width:3px;
-  background:var(--grad-gold);transform:scaleY(0);transform-origin:top;
-  transition:transform .5s cubic-bezier(.2,.8,.2,1);
-}
-.col-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lift);border-color:transparent}
-.col-card:hover::before{transform:scaleY(1)}
-.col-card .cidx{
-  font-family:'Cormorant Garamond',serif;font-style:italic;
-  font-size:1.05rem;color:var(--gold);
-}
-.col-card h3{
-  font-family:'Cormorant Garamond',serif;font-weight:500;
-  font-size:1.7rem;color:var(--espresso);margin:.5rem 0 .2rem;
-}
-.col-card .ar-sub{font-family:'Reem Kufi',sans-serif;direction:rtl;font-size:.9rem;color:var(--gold-deep);margin-bottom:.9rem}
-.col-card p{font-size:.94rem;color:var(--stone);max-width:34ch}
-.col-glyph{position:absolute;right:1.1rem;top:1.3rem;width:30px;height:30px;opacity:.5}
-
-/* ---------- gallery ---------- */
-.gallery{background:var(--espresso);color:var(--alabaster)}
-.gallery .eyebrow{color:var(--gold-lite)}
-.gallery .eyebrow::before{background:var(--grad-gold)}
-.gallery h2.section-title{color:var(--porcelain)}
-.gallery .lead{color:rgba(246,242,235,.6)}
-.g-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:2.6rem}
-.g-item{position:relative;overflow:hidden;border-radius:6px;background:#2c1f16}
-.g-item img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.8,.2,1);transform:scale(1.01)}
-.g-item:hover img{transform:scale(1.08)}
-.g-item.tall{grid-row:span 2}
-.g-item::after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px rgba(248,236,194,.14);border-radius:6px;pointer-events:none}
-
-/* ---------- visit ---------- */
-.visit-grid{display:flex;flex-direction:column;gap:clamp(2rem,6vw,3rem)}
-.hours-card{background:var(--porcelain);border:1px solid var(--vein);border-radius:12px;padding:clamp(1.5rem,5vw,2.2rem);box-shadow:var(--shadow-soft)}
-.hours-card h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.6rem;color:var(--espresso);margin-bottom:1.1rem}
-.hours-list{list-style:none}
-.hours-list li{
-  display:flex;justify-content:space-between;gap:1rem;align-items:baseline;
-  padding:.7rem 0;border-bottom:1px solid var(--vein);font-size:.95rem;
-}
-.hours-list li:last-child{border-bottom:none}
-.hours-list .day{color:var(--walnut);letter-spacing:.02em}
-.hours-list .time{color:var(--stone);font-variant-numeric:tabular-nums}
-.hours-list li.today{color:var(--gold-deep)}
-.hours-list li.today .day,.hours-list li.today .time{color:var(--gold-deep);font-weight:500}
-.today-pill{font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;border:1px solid var(--gold);color:var(--gold-deep);border-radius:99px;padding:.15rem .5rem;margin-left:.5rem}
-.addr{margin-top:1.4rem;padding-top:1.3rem;border-top:1px solid var(--vein);color:var(--stone);font-size:.95rem;display:flex;gap:.7rem}
-.addr svg{width:1.1rem;height:1.1rem;flex:none;margin-top:.2rem;color:var(--gold-deep)}
-.visit-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.5rem}
-
-.map-wrap{position:relative;border-radius:12px;overflow:hidden;box-shadow:var(--shadow-soft);border:1px solid var(--vein);min-height:300px}
-.map-wrap iframe{width:100%;height:100%;min-height:300px;border:0;display:block;filter:grayscale(.25) sepia(.12) contrast(1.02)}
-
-/* ---------- contact ---------- */
-.contact{text-align:center}
-.contact .contact-emblem{width:56px;margin:0 auto 1.6rem}
-.contact h2{margin-bottom:1rem}
-.contact p.sub{color:var(--stone);max-width:40ch;margin:0 auto 2rem;font-size:1.05rem}
-.contact .hero-cta{justify-content:center}
-.contact-phone{margin-top:1.8rem;font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--stone)}
-.contact-phone a{color:var(--gold-deep)}
-
-/* ---------- footer ---------- */
-footer{background:var(--ink);color:rgba(246,242,235,.72);padding-block:clamp(3rem,8vw,4.5rem)}
-.foot-grid{display:flex;flex-direction:column;gap:2rem}
-.foot-brand{display:flex;align-items:center;gap:.8rem}
-.foot-brand .emblem{width:42px;height:42px}
-.foot-brand .en{font-family:'Jost',sans-serif;letter-spacing:.3em;font-weight:500;font-size:.85rem;color:var(--porcelain);text-transform:uppercase}
-.foot-brand .ar{font-family:'Reem Kufi',sans-serif;direction:rtl;color:var(--gold-lite);font-size:.75rem;margin-top:.15rem}
-footer p{font-size:.85rem;max-width:40ch;line-height:1.7}
-.foot-bar{margin-top:1rem;padding-top:1.8rem;border-top:1px solid rgba(233,206,134,.14);display:flex;flex-direction:column;gap:1rem;font-size:.78rem;letter-spacing:.03em}
-.credit{color:rgba(246,242,235,.85)}
-.credit a{color:var(--gold-lite);border-bottom:1px solid rgba(233,206,134,.4);padding-bottom:1px;transition:color .3s}
-.credit a:hover{color:var(--gold-hi)}
-.demo-tag{color:rgba(246,242,235,.5);letter-spacing:.16em;text-transform:uppercase;font-size:.7rem}
-
-/* ---------- reveal ---------- */
-.reveal{opacity:0;transform:translateY(26px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
-.reveal.in{opacity:1;transform:none}
-.reveal.d1{transition-delay:.09s}
-.reveal.d2{transition-delay:.18s}
-.reveal.d3{transition-delay:.27s}
-
-@media (prefers-reduced-motion:reduce){
-  .reveal{opacity:1 !important;transform:none !important;transition:none !important}
-  .g-item img,.col-card,.btn{transition:none !important}
-  *{animation:none !important}
-}
-
-/* ---------- responsive up ---------- */
-@media(min-width:720px){
-  .g-grid{grid-template-columns:repeat(3,1fr);grid-auto-rows:1fr}
-  .col-grid{grid-template-columns:1fr 1fr}
-}
-@media(min-width:900px){
-  .menu-btn{display:none}
-  nav.desktop{display:flex;align-items:center;gap:2.2rem}
-  nav.desktop a{
-    font-family:'Jost',sans-serif;font-size:.78rem;font-weight:400;
-    letter-spacing:.16em;text-transform:uppercase;color:var(--walnut);
-    position:relative;padding:.3rem 0;transition:color .3s;
-  }
-  nav.desktop a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--grad-gold);transition:width .4s}
-  nav.desktop a:hover{color:var(--gold-deep)}
-  nav.desktop a:hover::after{width:100%}
-  .header-cta{display:inline-flex}
-
-  .hero-inner{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:clamp(2.5rem,5vw,4.5rem)}
-  .hero-cta .btn{flex:0 0 auto}
-  .hero-figure .frame{aspect-ratio:4/5}
-
-  .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;align-items:center}
-  .col-grid{grid-template-columns:repeat(4,1fr)}
-  .col-card{padding:2.2rem 1.5rem}
-  .visit-grid{display:grid;grid-template-columns:1fr 1.15fr;align-items:stretch}
-}
-@media(min-width:1100px){
-  .col-card h3{font-size:1.55rem}
-}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Reem+Kufi:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-<!-- shared gradient defs for all emblems -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <linearGradient id="goldgrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#8C6318"/>
-      <stop offset="30%" stop-color="#C39A45"/>
-      <stop offset="52%" stop-color="#F4E0A0"/>
-      <stop offset="74%" stop-color="#C39A45"/>
-      <stop offset="100%" stop-color="#7E560F"/>
-    </linearGradient>
-  </defs>
-</svg>
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- reusable emblem template rendered inline where needed -->
-<template id="emblem-tpl">
-  <svg class="emblem" viewBox="0 0 100 100" role="img" aria-label="MIDER emblem">
-    <circle class="stroke" cx="50" cy="46" r="34" stroke-width="2.2"/>
-    <!-- crown / soundwave M -->
-    <path class="stroke" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"
-      d="M30 55 L34 34 L41 50 L46 30 L50 52 L54 30 L59 50 L66 34 L70 55"/>
-    <!-- diamond -->
-    <path class="fillg" d="M50 60 L57 67 L50 78 L43 67 Z"/>
-    <path class="stroke" stroke-width="1.4" d="M43 67 L57 67 M50 60 L50 78 M46.5 63.5 L53.5 63.5"/>
-  </svg>
-</template>
-
-<header id="header">
-  <div class="bar">
-    <a class="brand" href="#top" aria-label="MIDER Jewellery home">
-      <span class="emblem-slot" style="width:38px;height:38px;display:inline-flex"></span>
-      <span class="brand-name">
-        <span class="en">Mider</span>
-        <span class="ar">مدر للمجوهرات</span>
+<!-- ============ HEADER ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="MIDER Jewellery — home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64" role="img" aria-label="MIDER monogram">
+          <circle cx="32" cy="30" r="27" fill="none" stroke="url(#gmark)" stroke-width="1.6"/>
+          <path d="M17 34 L20 16 L26 30 L32 14 L38 30 L44 16 L47 34 Z" fill="none" stroke="url(#gmark)" stroke-width="2.1" stroke-linejoin="round"/>
+          <path d="M26 40 L38 40 L34 50 L30 50 Z M26 40 L30 50 M38 40 L34 50 M26 40 L32 45 L38 40" fill="none" stroke="url(#gmark)" stroke-width="1.4" stroke-linejoin="round"/>
+          <defs>
+            <linearGradient id="gmark" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+              <stop offset="0" stop-color="#F0D89B"/><stop offset="0.5" stop-color="#C8993F"/><stop offset="1" stop-color="#8A5E24"/>
+            </linearGradient>
+          </defs>
+        </svg>
       </span>
+      <span class="brand-word">MIDER</span>
     </a>
-    <nav class="desktop" aria-label="Primary">
-      <a href="#about">The House</a>
+    <nav class="nav" aria-label="Primary">
       <a href="#collections">Collections</a>
       <a href="#gallery">Gallery</a>
       <a href="#visit">Visit</a>
+      <a href="#contact" class="nav-cta">Contact</a>
     </nav>
-    <a class="btn btn-gold header-cta" href="https://wa.me/971569914644" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.77-.87-2-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.24-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/><path d="M12 2C6.48 2 2 6.48 2 12c0 1.77.46 3.43 1.27 4.88L2 22l5.25-1.38A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.18c-1.62 0-3.13-.44-4.43-1.2l-.32-.19-3.11.82.83-3.03-.2-.33A8.13 8.13 0 013.82 12 8.18 8.18 0 0112 3.82 8.18 8.18 0 0120.18 12 8.18 8.18 0 0112 20.18z"/></svg>
-      WhatsApp
-    </a>
-    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="drawer">
-      <span></span><span></span><span></span>
-    </button>
   </div>
 </header>
 
-<div class="drawer" id="drawer">
-  <a href="#about"><span class="idx">01</span> The House</a>
-  <a href="#collections"><span class="idx">02</span> Collections</a>
-  <a href="#gallery"><span class="idx">03</span> Gallery</a>
-  <a href="#visit"><span class="idx">04</span> Visit &amp; Hours</a>
-  <a class="btn btn-gold" href="https://wa.me/971569914644" target="_blank" rel="noopener">Enquire on WhatsApp</a>
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" aria-labelledby="heroTitle">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy reveal">
+      <p class="eyebrow">The Gold Center · Deira · Dubai</p>
+      <div class="hero-mark" aria-hidden="true">
+        <svg viewBox="0 0 64 64">
+          <circle cx="32" cy="30" r="27" fill="none" stroke="url(#gh)" stroke-width="1.4"/>
+          <path d="M17 34 L20 16 L26 30 L32 14 L38 30 L44 16 L47 34 Z" fill="none" stroke="url(#gh)" stroke-width="2" stroke-linejoin="round"/>
+          <path d="M26 40 L38 40 L34 50 L30 50 Z M26 40 L32 45 L38 40" fill="none" stroke="url(#gh)" stroke-width="1.3" stroke-linejoin="round"/>
+          <defs><linearGradient id="gh" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#F5E3B0"/><stop offset="0.55" stop-color="#C8993F"/><stop offset="1" stop-color="#8A5E24"/>
+          </linearGradient></defs>
+        </svg>
+      </div>
+      <h1 id="heroTitle" class="hero-title"><span class="gold-foil">MIDER</span><span class="hero-sub-word">Jewellery</span></h1>
+      <p class="hero-ar" lang="ar" dir="rtl">مدر للذهب والمجوهرات</p>
+      <p class="hero-lede">A Deira gold house where 21&nbsp;and 22&nbsp;karat is shaped by hand — bridal sets, everyday gold, diamonds, and pieces made only for you.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/971569914644" target="_blank" rel="noopener">
+          <span class="btn-ico" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.8-.9-2.1-1-.28-.1-.48-.15-.68.15-.2.3-.78 1-.95 1.2-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.22 3.1c.15.2 2.12 3.25 5.15 4.55.72.3 1.28.5 1.72.63.72.23 1.38.2 1.9.12.58-.08 1.8-.73 2.05-1.44.25-.7.25-1.3.18-1.44-.07-.13-.27-.2-.57-.35z M12 2a10 10 0 0 0-8.6 15.05L2 22l5.1-1.33A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.1.8.83-3-.2-.31A8.2 8.2 0 1 1 12 20.2z"/></svg>
+          </span>
+          Message on WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#collections">View collections</a>
+      </div>
+    </div>
+    <div class="hero-figure reveal" data-reveal-delay="1">
+      <figure class="frame">
+        <img src="assets/photo-4.jpg" width="900" height="1200" alt="A hand wearing a woven 21-karat gold ring and matching bracelet at the MIDER counter." loading="eager" />
+      </figure>
+      <figure class="frame frame-sm">
+        <img src="assets/photo-2.jpg" width="1280" height="960" alt="A gold bracelet set presented in a MIDER Jewellery gift box, resting on a bed of gold bangles." loading="lazy" />
+      </figure>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#collections" aria-label="Scroll to collections">
+    <span>Explore</span>
+    <span class="scroll-line" aria-hidden="true"></span>
+  </a>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="karat-strip" aria-hidden="true">
+  <div class="karat-track">
+    <span>21K</span><span class="dot">◆</span><span>Bridal Sets</span><span class="dot">◆</span><span>22K</span><span class="dot">◆</span><span>Diamonds</span><span class="dot">◆</span><span>Bespoke Craft</span><span class="dot">◆</span><span>Bangles</span><span class="dot">◆</span>
+    <span>21K</span><span class="dot">◆</span><span>Bridal Sets</span><span class="dot">◆</span><span>22K</span><span class="dot">◆</span><span>Diamonds</span><span class="dot">◆</span><span>Bespoke Craft</span><span class="dot">◆</span><span>Bangles</span><span class="dot">◆</span>
+  </div>
 </div>
 
-<main id="top">
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="wrap hero-inner">
-      <div class="hero-copy">
-        <span class="emblem-slot hero-emblem reveal" style="display:inline-flex;width:76px;height:76px"></span>
-        <h1 class="reveal d1">Gold, in its<br>most <em>refined</em><br>form.</h1>
-        <p class="kicker reveal d1">مدر للذهب والمجوهرات</p>
-        <p class="sub reveal d2">A Dubai gold house in the heart of Deira's Gold Souk — 21 &amp; 22-karat sets, brilliant diamonds and bridal pieces, hand-selected and made to be worn for a lifetime.</p>
-        <div class="hero-cta reveal d2">
-          <a class="btn btn-gold" href="https://wa.me/971569914644" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.77-.87-2-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.24-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/><path d="M12 2C6.48 2 2 6.48 2 12c0 1.77.46 3.43 1.27 4.88L2 22l5.25-1.38A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.18c-1.62 0-3.13-.44-4.43-1.2l-.32-.19-3.11.82.83-3.03-.2-.33A8.13 8.13 0 013.82 12 8.18 8.18 0 0112 3.82 8.18 8.18 0 0120.18 12 8.18 8.18 0 0112 20.18z"/></svg>
-            Enquire on WhatsApp
-          </a>
-          <a class="btn btn-ghost" href="#visit">Book a Viewing</a>
-        </div>
-        <div class="trust reveal d3">
-          <span class="stars" aria-hidden="true">★★★★★</span>
-          <span><b style="color:var(--walnut);font-weight:500">4.7</b> Google rating</span>
-          <span class="dot"></span>
-          <span>Gold Center, Deira · Dubai</span>
-        </div>
-      </div>
-      <figure class="hero-figure reveal d2">
-        <div class="frame">
-          <img src="assets/photo-2.jpg" width="1200" height="900"
-            alt="A MIDER Jewellery gold set presented in the house's signature box, resting on a tray of gold bangles" fetchpriority="high" data-parallax />
-        </div>
-        <div class="hero-badge"><b>21K</b> · <b>22K</b> Gold</div>
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about" aria-labelledby="aboutTitle">
+  <div class="wrap about-grid">
+    <div class="about-media reveal">
+      <figure class="frame">
+        <img src="assets/photo-1.jpg" width="1280" height="720" alt="Inside MIDER Jewellery — a marble wall with the gold MIDER logo above a seating lounge." loading="lazy" />
       </figure>
     </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="about" id="about">
-    <div class="wrap about-grid">
-      <figure class="about-figure reveal">
-        <img src="assets/photo-4.jpg" width="960" height="1200" loading="lazy"
-          alt="The MIDER emblem in polished gold on white marble with warm walnut panelling in the showroom" data-parallax />
-      </figure>
-      <div class="about-copy">
-        <span class="eyebrow reveal">The House of Mider</span>
-        <h2 class="section-title reveal d1" style="margin-top:1rem">A gold house<br>built on trust.</h2>
-        <p class="reveal d2"><span class="serif">Set among the storied lanes of Deira's Gold Souk,</span> MIDER Jewellery brings the craft of the goldsmith into a calm, considered space — white marble, warm walnut, and cases that let the gold speak.</p>
-        <p class="reveal d2">Every piece is chosen for the purity of its metal and the honesty of its price. From everyday chains to statement bridal sets, we weigh, we advise, and we let you take your time. That is how families come back to us across generations.</p>
-        <div class="stats reveal d3">
-          <div class="stat"><div class="num gold-text">21·22K</div><div class="lab">Hallmarked Gold</div></div>
-          <div class="stat"><div class="num gold-text">Deira</div><div class="lab">Gold Souk, Dubai</div></div>
-          <div class="stat"><div class="num gold-text">4.7★</div><div class="lab">Google Rated</div></div>
-        </div>
-      </div>
+    <div class="about-copy reveal" data-reveal-delay="1">
+      <p class="eyebrow">The House</p>
+      <h2 id="aboutTitle" class="section-title">Gold, kept honest.</h2>
+      <p>MIDER Jewellery sits inside The Gold Center in Al&nbsp;Ras, the heart of Deira's gold trade. Between marble and warm wood, our counters carry hand-finished 21K and 22K gold — the pieces families come back for across generations.</p>
+      <p>Bring a photo, an heirloom, or an idea. We weigh openly, quote clearly, and craft it properly. That is the whole promise.</p>
+      <ul class="stat-row">
+        <li><span class="stat-num gold-foil">21K &amp; 22K</span><span class="stat-lbl">Hallmarked gold</span></li>
+        <li><span class="stat-num gold-foil">Bespoke</span><span class="stat-lbl">Made to your design</span></li>
+        <li><span class="stat-num gold-foil">Deira</span><span class="stat-lbl">The Gold Center, Al Ras</span></li>
+      </ul>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- COLLECTIONS -->
-  <section id="collections">
-    <div class="wrap">
-      <div class="col-head">
-        <span class="eyebrow reveal">Collections</span>
-        <h2 class="section-title reveal d1">What we keep<br>in the cases.</h2>
-        <p class="lead reveal d2">Four ways into the house — from daily gold to the piece you commission yourself.</p>
-      </div>
-      <div class="col-grid">
-        <article class="col-card reveal">
-          <span class="emblem-slot col-glyph" style="display:inline-flex;width:30px;height:30px"></span>
-          <div class="cidx">i.</div>
-          <h3>Gold Sets</h3>
-          <div class="ar-sub">أطقم ذهب</div>
-          <p>Necklace, bangle and earring sets in 21 &amp; 22K — from delicate daily wear to full occasion suites.</p>
-        </article>
-        <article class="col-card reveal d1">
-          <span class="emblem-slot col-glyph" style="display:inline-flex;width:30px;height:30px"></span>
-          <div class="cidx">ii.</div>
-          <h3>Diamonds</h3>
-          <div class="ar-sub">ألماس</div>
-          <p>Certified brilliant-cut diamonds set in gold — rings, pendants and tennis pieces with real fire.</p>
-        </article>
-        <article class="col-card reveal d2">
-          <span class="emblem-slot col-glyph" style="display:inline-flex;width:30px;height:30px"></span>
-          <div class="cidx">iii.</div>
+<div class="karat-rule" role="separator" aria-hidden="true"><span class="karat-diamond"></span></div>
+
+<!-- ============ COLLECTIONS ============ -->
+<section class="collections" id="collections" aria-labelledby="colTitle">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="eyebrow">What we make</p>
+      <h2 id="colTitle" class="section-title">Four ways into gold.</h2>
+      <p class="section-intro">From an everyday bangle to a full bridal set, each piece is chosen or made in-house and finished by hand.</p>
+    </header>
+    <div class="col-grid">
+      <article class="col-card reveal">
+        <div class="col-img"><img src="assets/photo-2.jpg" width="1280" height="960" alt="Delicate gold chain bracelets in a MIDER gift box over a tray of bangles." loading="lazy" /></div>
+        <div class="col-body">
+          <span class="col-index">01 — Everyday</span>
+          <h3>Gold</h3>
+          <p>Bangles, chains and rings in 21K and 22K — the weight and warmth of real gold, worn every day.</p>
+        </div>
+      </article>
+      <article class="col-card reveal" data-reveal-delay="1">
+        <div class="col-img"><img src="assets/photo-3.jpg" width="960" height="1280" alt="Trays of gold necklace and earring sets on display beneath a MIDER shopping bag." loading="lazy" /></div>
+        <div class="col-body">
+          <span class="col-index">02 — Occasion</span>
           <h3>Bridal</h3>
-          <div class="ar-sub">مجوهرات العروس</div>
-          <p>Statement bridal sets and wedding bands prepared for the day — and for every anniversary after it.</p>
-        </article>
-        <article class="col-card reveal d3">
-          <span class="emblem-slot col-glyph" style="display:inline-flex;width:30px;height:30px"></span>
-          <div class="cidx">iv.</div>
+          <p>Complete wedding sets — necklace, earrings and bangles that carry a family celebration.</p>
+        </div>
+      </article>
+      <article class="col-card reveal" data-reveal-delay="2">
+        <div class="col-img"><img src="assets/photo-4.jpg" width="900" height="1200" alt="A woven gold ring and bracelet worn on the hand at MIDER." loading="lazy" /></div>
+        <div class="col-body">
+          <span class="col-index">03 — Brilliance</span>
+          <h3>Diamonds</h3>
+          <p>Diamond-set rings, pendants and bracelets — brilliance chosen to sit beautifully in gold.</p>
+        </div>
+      </article>
+      <article class="col-card reveal" data-reveal-delay="3">
+        <div class="col-img"><img src="assets/photo-5.jpg" width="960" height="1280" alt="The gold MIDER crown logo set into a marble and wood display pillar in the store." loading="lazy" /></div>
+        <div class="col-body">
+          <span class="col-index">04 — Made for you</span>
           <h3>Bespoke</h3>
-          <div class="ar-sub">تصميم خاص</div>
-          <p>Bring a sketch, a photo, or an idea. We craft one-of-a-kind pieces to your weight, karat and design.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- GALLERY -->
-  <section class="gallery" id="gallery">
-    <div class="wrap">
-      <span class="eyebrow reveal">Inside the Showroom</span>
-      <h2 class="section-title reveal d1" style="margin-top:1rem">The gallery.</h2>
-      <p class="lead reveal d2">A closer look at the pieces and the space they are shown in.</p>
-      <div class="g-grid">
-        <figure class="g-item tall reveal">
-          <img src="assets/photo-5.jpg" width="960" height="1280" loading="lazy"
-            alt="A hand wearing a MIDER gold ring and layered gold bracelets above the display cases" />
-        </figure>
-        <figure class="g-item reveal d1">
-          <img src="assets/photo-3.jpg" width="960" height="1280" loading="lazy"
-            alt="The MIDER signature bag set above a case filled with gold pendants and earrings" />
-        </figure>
-        <figure class="g-item reveal d2">
-          <img src="assets/photo-2.jpg" width="1200" height="900" loading="lazy"
-            alt="A gold bracelet set in the MIDER presentation box over rows of gold bangles" />
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- VISIT -->
-  <section id="visit">
-    <div class="wrap">
-      <div class="col-head">
-        <span class="eyebrow reveal">Visit Us</span>
-        <h2 class="section-title reveal d1">Come and try<br>them on.</h2>
-      </div>
-      <div class="visit-grid">
-        <div class="hours-card reveal">
-          <h3>Opening Hours</h3>
-          <ul class="hours-list" id="hours">
-            <li data-day="1"><span class="day">Monday</span><span class="time">1:00 – 10:00 PM</span></li>
-            <li data-day="2"><span class="day">Tuesday</span><span class="time">1:00 – 10:00 PM</span></li>
-            <li data-day="3"><span class="day">Wednesday</span><span class="time">1:00 – 10:00 PM</span></li>
-            <li data-day="4"><span class="day">Thursday</span><span class="time">1:00 – 10:00 PM</span></li>
-            <li data-day="5"><span class="day">Friday</span><span class="time">2:30 – 10:00 PM</span></li>
-            <li data-day="6"><span class="day">Saturday</span><span class="time">1:00 – 10:00 PM</span></li>
-            <li data-day="0"><span class="day">Sunday</span><span class="time">4:30 – 10:00 PM</span></li>
-          </ul>
-          <div class="addr">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
-            <span>The Gold Center, Zone 5, Floor 5, Office 137<br>Al Ras, Deira · Dubai, UAE</span>
-          </div>
-          <div class="visit-actions">
-            <a class="btn btn-gold" href="https://maps.google.com/?cid=12867091736849918059&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">Get Directions</a>
-            <a class="btn btn-ghost" href="https://wa.me/971569914644" target="_blank" rel="noopener">Message Us</a>
-          </div>
+          <p>Bring a design or an heirloom to remake. We shape it, quote it openly, and craft it to keep.</p>
         </div>
-        <div class="map-wrap reveal d1" id="mapwrap"
-          data-src="https://maps.google.com/maps?q=25.271310699999997,55.2975916&z=17&hl=en&output=embed">
-          <!-- iframe injected on scroll for performance -->
-        </div>
-      </div>
+      </article>
     </div>
-  </section>
+    <div class="col-cta reveal">
+      <a class="btn btn-primary" href="https://wa.me/971569914644" target="_blank" rel="noopener">Ask about a piece on WhatsApp</a>
+    </div>
+  </div>
+</section>
 
-  <!-- CONTACT -->
-  <section class="contact" id="contact">
-    <div class="wrap">
-      <span class="emblem-slot contact-emblem reveal" style="display:inline-flex;width:56px;height:56px"></span>
-      <div class="karat-rule reveal" style="max-width:220px;margin-inline:auto 1.6rem"><span class="line"></span><span class="dia"></span><span class="line"></span></div>
-      <h2 class="section-title reveal d1">Let's find your piece.</h2>
-      <p class="sub reveal d2">Send us a message and we'll set aside what suits you, or book a private viewing at the showroom. We reply on WhatsApp.</p>
-      <div class="hero-cta reveal d2">
-        <a class="btn btn-gold" href="https://wa.me/971569914644" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.77-.87-2-.97-.28-.1-.48-.15-.68.15-.2.3-.78.97-.96 1.17-.18.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.24-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5 0 1.47 1.07 2.9 1.22 3.1.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/><path d="M12 2C6.48 2 2 6.48 2 12c0 1.77.46 3.43 1.27 4.88L2 22l5.25-1.38A9.94 9.94 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.18c-1.62 0-3.13-.44-4.43-1.2l-.32-.19-3.11.82.83-3.03-.2-.33A8.13 8.13 0 013.82 12 8.18 8.18 0 0112 3.82 8.18 8.18 0 0120.18 12 8.18 8.18 0 0112 20.18z"/></svg>
-          Enquire on WhatsApp
-        </a>
-        <a class="btn btn-ghost" href="tel:+971569914644">Call +971 56 991 4644</a>
-      </div>
-      <p class="contact-phone reveal d3">Gold Souk · Deira · <a href="tel:+971569914644">+971 56 991 4644</a></p>
+<div class="karat-rule" role="separator" aria-hidden="true"><span class="karat-diamond"></span></div>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="gallery" aria-labelledby="galTitle">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="eyebrow">From the counter</p>
+      <h2 id="galTitle" class="section-title">Inside the house.</h2>
+    </header>
+    <div class="gal-grid">
+      <figure class="gal-item gal-tall reveal"><img src="assets/photo-4.jpg" width="900" height="1200" alt="Gold ring and bracelet worn on the hand at the MIDER counter." loading="lazy" /></figure>
+      <figure class="gal-item reveal" data-reveal-delay="1"><img src="assets/photo-2.jpg" width="1280" height="960" alt="Gold bracelet set in a MIDER gift box." loading="lazy" /></figure>
+      <figure class="gal-item reveal" data-reveal-delay="2"><img src="assets/photo-1.jpg" width="1280" height="720" alt="The MIDER Jewellery lounge and marble logo wall." loading="lazy" /></figure>
+      <figure class="gal-item gal-tall reveal" data-reveal-delay="1"><img src="assets/photo-3.jpg" width="960" height="1280" alt="Displays of gold sets beneath a MIDER shopping bag." loading="lazy" /></figure>
+      <figure class="gal-item gal-wide reveal" data-reveal-delay="2"><img src="assets/photo-5.jpg" width="960" height="1280" alt="The gold MIDER crown emblem on a marble pillar." loading="lazy" /></figure>
     </div>
-  </section>
+  </div>
+</section>
+
+<div class="karat-rule" role="separator" aria-hidden="true"><span class="karat-diamond"></span></div>
+
+<!-- ============ VISIT (hours + map) ============ -->
+<section class="visit" id="visit" aria-labelledby="visitTitle">
+  <div class="wrap visit-grid">
+    <div class="visit-copy reveal">
+      <p class="eyebrow">Visit the shop</p>
+      <h2 id="visitTitle" class="section-title">Find us in Deira.</h2>
+      <address class="addr">
+        The Gold Center, Zone 5, Floor 5, Office No. 137<br />
+        Al Ras, Deira, Dubai, United Arab Emirates
+      </address>
+      <a class="btn btn-ghost btn-inline" href="https://maps.google.com/?cid=12867091736849918059&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA" target="_blank" rel="noopener">Get directions</a>
+
+      <h3 class="hours-title">Opening hours</h3>
+      <ul class="hours" id="hoursList">
+        <li data-day="1"><span class="hd">Monday</span><span class="ht">1:00 – 10:00 PM</span></li>
+        <li data-day="2"><span class="hd">Tuesday</span><span class="ht">1:00 – 10:00 PM</span></li>
+        <li data-day="3"><span class="hd">Wednesday</span><span class="ht">1:00 – 10:00 PM</span></li>
+        <li data-day="4"><span class="hd">Thursday</span><span class="ht">1:00 – 10:00 PM</span></li>
+        <li data-day="5"><span class="hd">Friday</span><span class="ht">2:30 – 10:00 PM</span></li>
+        <li data-day="6"><span class="hd">Saturday</span><span class="ht">1:00 – 10:00 PM</span></li>
+        <li data-day="0"><span class="hd">Sunday</span><span class="ht">4:30 PM – 12:00 AM</span></li>
+      </ul>
+    </div>
+    <div class="visit-map reveal" data-reveal-delay="1">
+      <div class="map-frame">
+        <iframe
+          src="https://maps.google.com/maps?q=25.271310699999997,55.2975916&z=17&hl=en&output=embed"
+          title="Map to MIDER Jewellery, The Gold Center, Deira, Dubai"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact" aria-labelledby="contactTitle">
+  <div class="wrap contact-inner reveal">
+    <span class="hero-mark contact-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64">
+        <circle cx="32" cy="30" r="27" fill="none" stroke="url(#gc)" stroke-width="1.4"/>
+        <path d="M17 34 L20 16 L26 30 L32 14 L38 30 L44 16 L47 34 Z" fill="none" stroke="url(#gc)" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M26 40 L38 40 L34 50 L30 50 Z M26 40 L32 45 L38 40" fill="none" stroke="url(#gc)" stroke-width="1.3" stroke-linejoin="round"/>
+        <defs><linearGradient id="gc" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#F5E3B0"/><stop offset="0.55" stop-color="#C8993F"/><stop offset="1" stop-color="#8A5E24"/>
+        </linearGradient></defs>
+      </svg>
+    </span>
+    <p class="eyebrow">Let's talk gold</p>
+    <h2 id="contactTitle" class="section-title contact-title">Send a message, get a straight answer.</h2>
+    <p class="contact-lede">Prices, weights, a bridal set, or a piece to make — message us on WhatsApp and we'll reply with real details.</p>
+    <a class="btn btn-primary btn-lg" href="https://wa.me/971569914644" target="_blank" rel="noopener">
+      <span class="btn-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.15-1.8-.9-2.1-1-.28-.1-.48-.15-.68.15-.2.3-.78 1-.95 1.2-.18.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.78-1.67-2.08-.18-.3-.02-.46.13-.6.13-.14.3-.35.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.53.08-.8.38-.28.3-1.05 1.02-1.05 2.5s1.08 2.9 1.22 3.1c.15.2 2.12 3.25 5.15 4.55.72.3 1.28.5 1.72.63.72.23 1.38.2 1.9.12.58-.08 1.8-.73 2.05-1.44.25-.7.25-1.3.18-1.44-.07-.13-.27-.2-.57-.35z M12 2a10 10 0 0 0-8.6 15.05L2 22l5.1-1.33A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-3.1.8.83-3-.2-.31A8.2 8.2 0 1 1 12 20.2z"/></svg></span>
+      +971 56 991 4644
+    </a>
+    <p class="contact-note">The Gold Center · Al Ras · Deira · Dubai</p>
+  </div>
+</section>
+
 </main>
 
-<footer>
-  <div class="wrap foot-grid">
-    <div class="foot-brand">
-      <span class="emblem-slot" style="display:inline-flex;width:42px;height:42px"></span>
-      <span class="brand-name">
-        <span class="en">Mider Jewellery</span>
-        <span class="ar">مدر للذهب والمجوهرات</span>
-      </span>
+<!-- ============ FOOTER ============ -->
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <span class="brand-word footer-word">MIDER</span>
+      <span class="footer-ar" lang="ar" dir="rtl">مدر للذهب والمجوهرات</span>
     </div>
-    <p>A gold house in Deira's Gold Souk — 21 &amp; 22K gold, diamonds, bridal and bespoke commissions. The Gold Center, Zone 5, Floor 5, Office 137, Al Ras, Dubai, UAE.</p>
-    <div class="foot-bar">
-      <span class="credit">Designed &amp; built by <a href="https://www.aro.solutions" target="_blank" rel="noopener">ARO Solutions</a> — makers of luxury sites for jewellers, including <a href="https://khalilijewellery.com" target="_blank" rel="noopener">Khalili Jewellery</a>.</span>
-      <span class="demo-tag">Demo by ARO Solutions</span>
+
+    <div class="credibility">
+      <p class="cred-line">Designed by <a href="https://www.aro.solutions" target="_blank" rel="noopener">ARO Solutions</a> — a web studio for premium brands.</p>
+      <p class="cred-proof">Portfolio proof: <a href="https://khalilijewellery.com" target="_blank" rel="noopener">Khalili Jewellery</a>, another jewellery house we build for.</p>
     </div>
+
+    <p class="footer-credit">Demo by ARO Solutions</p>
   </div>
 </footer>
 
-<script>
-(function(){
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  // inject emblem into every slot
-  var tpl = document.getElementById('emblem-tpl');
-  document.querySelectorAll('.emblem-slot').forEach(function(slot){
-    var svg = tpl.content.firstElementChild.cloneNode(true);
-    svg.style.width='100%'; svg.style.height='100%';
-    slot.appendChild(svg);
-  });
-
-  // sticky header condense
-  var header = document.getElementById('header');
-  var onScroll = function(){
-    if(window.scrollY > 24) header.classList.add('scrolled');
-    else header.classList.remove('scrolled');
-  };
-  onScroll();
-  window.addEventListener('scroll', onScroll, {passive:true});
-
-  // mobile drawer
-  var menuBtn = document.querySelector('.menu-btn');
-  var drawer = document.getElementById('drawer');
-  var toggle = function(open){
-    var isOpen = open !== undefined ? open : !drawer.classList.contains('open');
-    drawer.classList.toggle('open', isOpen);
-    menuBtn.setAttribute('aria-expanded', isOpen);
-    document.body.style.overflow = isOpen ? 'hidden' : '';
-  };
-  menuBtn.addEventListener('click', function(){ toggle(); });
-  drawer.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ toggle(false); }); });
-  document.addEventListener('keydown', function(e){ if(e.key==='Escape') toggle(false); });
-
-  // scroll reveal
-  if(reduce){
-    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
-  } else {
-    var io = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
-      });
-    }, {threshold:0.14, rootMargin:'0px 0px -8% 0px'});
-    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
-  }
-
-  // lazy map iframe
-  var mapWrap = document.getElementById('mapwrap');
-  if(mapWrap){
-    var mapIO = new IntersectionObserver(function(entries){
-      entries.forEach(function(en){
-        if(en.isIntersecting){
-          var f = document.createElement('iframe');
-          f.src = mapWrap.dataset.src;
-          f.title = 'Map to MIDER Jewellery, The Gold Center, Deira, Dubai';
-          f.loading = 'lazy';
-          f.referrerPolicy = 'no-referrer-when-downgrade';
-          f.setAttribute('allowfullscreen','');
-          mapWrap.appendChild(f);
-          mapIO.disconnect();
-        }
-      });
-    }, {rootMargin:'250px'});
-    mapIO.observe(mapWrap);
-  }
-
-  // highlight today's hours (Dubai time, UTC+4)
-  try{
-    var now = new Date();
-    var utc = now.getTime() + now.getTimezoneOffset()*60000;
-    var dubai = new Date(utc + 4*3600000);
-    var d = dubai.getDay();
-    var li = document.querySelector('#hours li[data-day="'+d+'"]');
-    if(li){
-      li.classList.add('today');
-      var pill = document.createElement('span');
-      pill.className='today-pill'; pill.textContent='Today';
-      li.querySelector('.day').appendChild(pill);
-    }
-  }catch(e){}
-
-  // gentle parallax (transform only, rAF-throttled)
-  if(!reduce){
-    var pxEls = document.querySelectorAll('[data-parallax]');
-    var ticking = false;
-    var run = function(){
-      var vh = window.innerHeight;
-      pxEls.forEach(function(el){
-        var r = el.getBoundingClientRect();
-        if(r.bottom < -40 || r.top > vh+40) return;
-        var prog = (r.top + r.height/2 - vh/2) / vh; // -0.5..0.5
-        el.style.transform = 'scale(1.06) translateY(' + (prog * -16).toFixed(2) + 'px)';
-      });
-      ticking = false;
-    };
-    window.addEventListener('scroll', function(){
-      if(!ticking){ ticking = true; requestAnimationFrame(run); }
-    }, {passive:true});
-    run();
-  }
-})();
-</script>
+<script src="script.js" defer></script>
 </body>
 </html>

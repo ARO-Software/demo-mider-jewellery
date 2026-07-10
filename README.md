@@ -1,35 +1,33 @@
 # MIDER Jewellery — Demo Site
 
-**Business:** MIDER Jewellery · مدر للذهب والمجوهرات (Mider for Gold & Jewellery)
-**Category:** Jewelry store (luxury gold & diamonds)
-**Location:** The Gold Center, Zone 5, Floor 5, Office 137 — Al Ras, Deira, Dubai, UAE
-**pitch_type:** site
-**Build date:** 2026-07-07
-**Demo URL:** https://aro-software.github.io/demo-mider-jewellery/
+Live demo built by **ARO Solutions** for MIDER Jewellery (مدر للذهب والمجوهرات — Mider for Gold & Jewellery), a gold house in The Gold Center, Al Ras, Deira, Dubai.
 
-## About this build
-Single-page, static demo site (no backend). Art direction: **Luxury Gold & Diamond** —
-white marble + metallic gold gradients + warm walnut accents, echoing the store's real
-showroom and its gold-on-marble emblem. Editorial serif display (Cormorant Garamond)
-paired with a geometric utility sans (Jost) and Reem Kufi for Arabic accents. English-first
-(LTR) with bilingual Arabic touches. Mobile-first, animated with IntersectionObserver
-scroll-reveal, a condensing sticky header, gentle parallax and hover motion — all
-`prefers-reduced-motion`-aware.
+- **Business:** MIDER Jewellery
+- **Category:** Jewelry store (gold · bridal · diamonds · bespoke)
+- **pitch_type:** site
+- **Locale:** en (Dubai) — English-first, LTR, bilingual Arabic accents
+- **Build date:** 2026-07-10
+- **Demo URL:** https://aro-software.github.io/demo-mider-jewellery/
+
+## Art direction
+"Warm vault" — a deep espresso brown-black (echoing the store's walnut slats) against warm
+marble ivory and metallic gold-foil gradients, deliberately distinct from the usual
+black-and-gold jeweller look. Display type: **Cormorant Garamond**; UI/body: **Jost**;
+Arabic accents: **Reem Kufi**. Signature: a hand-built SVG crown-and-diamond monogram
+rebuilt from the real storefront emblem, plus recurring "karat rule" diamond dividers.
 
 ## Sections
-Hero · The House (about) · Collections (gold sets · diamonds · bridal · bespoke) ·
-Gallery · Visit (hours + lazy-loaded Google Map + directions) · Contact (WhatsApp CTA).
+Hero · The House (about) · Collections (Gold · Bridal · Diamonds · Bespoke) ·
+Gallery · Visit (hours with today auto-highlighted + lazy Google Map + directions) ·
+Contact (WhatsApp CTA).
 
-## Key details
-- **WhatsApp CTA:** https://wa.me/971569914644 (the business's own number)
-- **Google Map:** lazy-loaded iframe + "Get Directions" deep link
-- **Photos:** local, from the store's Google listing — `assets/photo-2.jpg`,
-  `photo-3.jpg`, `photo-4.jpg`, `photo-5.jpg` (optimized). No hotlinking.
+## Stack & details
+- Static single-page: `index.html`, `styles.css`, `script.js`, local photos in `assets/`.
+- No backend, no trackers. Mobile-first (375px), motion respects `prefers-reduced-motion`.
+- **WhatsApp CTA:** https://wa.me/971569914644 (the business's own number).
+- **Google Map:** lazy-loaded iframe + "Get Directions" deep link.
+- **Photos:** local `assets/photo-1…5.jpg`, copied from the store's listing. No hotlinking.
 - **Logotype:** hand-built gold crown-and-diamond SVG emblem (not a stretched image).
-
-## Files
-- `index.html` — the site (inline CSS/JS)
-- `assets/` — copied, optimized showroom photos
 
 ---
 Demo by ARO Solutions · https://www.aro.solutions
